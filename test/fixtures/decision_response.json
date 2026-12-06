@@ -1,0 +1,21 @@
+{
+  "answers": {
+    "problem": {
+      "type": "choice",
+      "choice": "review_throughput",
+      "confidence": 0.82,
+      "probabilities": {
+        "none": 0.01,
+        "performance": 0.04,
+        "review_throughput": 0.88,
+        "reliability": 0.05,
+        "maintainability": 0.01,
+        "scalability": 0.01
+      }
+    }
+  },
+  "id": "gen-dec-test",
+  "model": "typesafe/jev-1.13-20260917",
+  "provider": "TypeSafe",
+  "usage": { "cost": 0.000019992, "input_tokens": 476, "output_tokens": 70 }
+}
